@@ -24,3 +24,4 @@ The CV's phone number, street-level address (if any), and referee contact detail
 2. Open repository **Settings → Pages**.
 3. Under Build and deployment, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, then save.
 4. After deployment, copy the live URL into this README and test it on desktop and mobile.
+**Live Website:** https://titaniumzz.github.io/IpekPortfolio/
